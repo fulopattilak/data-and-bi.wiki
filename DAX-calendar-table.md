@@ -8,11 +8,9 @@ You can find my DAX calendar script on my GitHub: [DAX Calendar](https://github.
 - _endDate = End date of the calendar.
 - _locale = Locale of the date formats. 
 
-### Background
+### Justification
 
 A locally created calendar table should be only used if a master calendar is not available from the source.
-
-### Justification
 
 Contrary to most cases of table creation, I prefer to create the Calendar table for Power BI in DAX instead of Power Query.
 
