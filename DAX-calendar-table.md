@@ -1,6 +1,6 @@
 ### Summary
 
-You can find my DAX calendar script on my GitHub: [DAX Calendar](https://github.com/fulopattilak/ms_power_bi/blob/a0ca060f3bc87031bce179373fe2282238276c94/dax/calendar.txt)
+You can find my DAX calendar script on my GitHub: [DAX Calendar](https://github.com/fulopattilak/ms_power_bi/blob/main/dax/calendar.txt)
 
 **Variables**:
 
