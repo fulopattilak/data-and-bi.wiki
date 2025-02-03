@@ -1,7 +1,7 @@
 # Summary and usage
 
 Here, you can find a DAX script that I wrote for report documentation purposes: <br>
-[DAX SCRIPT]()
+[DAX Documenter](dax/documenter.txt)
 
 1. Install DAX Studio
     * I currently use '[MikeCarlo/BusinessOps](https://github.com/MikeCarlo/BusinessOps/releases)' to manage my PBI extensions.
