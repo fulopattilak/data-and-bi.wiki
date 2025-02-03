@@ -10,7 +10,7 @@ You can find my DAX calendar script on my GitHub: [DAX Calendar](https://github.
 
 ### Background
 
-This should be only used if a master calendar is not available from the source.
+A locally created calendar table should be only used if a master calendar is not available from the source.
 
 ### Justification
 
