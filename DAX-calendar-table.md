@@ -4,9 +4,9 @@ You can find my DAX calendar script on my GitHub: [DAX Calendar](https://github.
 
 **Variables**:
 
-_startDate = Start date of the calendar.
-_endDate = End date of the calendar.
-_locale = Locale of the date formats. 
+- _startDate = Start date of the calendar.
+- _endDate = End date of the calendar.
+- _locale = Locale of the date formats. 
 
 ### Background
 
