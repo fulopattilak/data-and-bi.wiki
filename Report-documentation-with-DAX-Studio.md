@@ -16,7 +16,7 @@ The script provides a tabular summary of:
 1. **Install DAX Studio**: I recommend using [MikeCarlo/BusinessOps](https://github.com/MikeCarlo/BusinessOps) to manage Power BI (PBI) extensions.
 2. **Open the Report**: Open the report in PBI Desktop.
 3. **Connect to the Report**: Open DAX Studio and connect to the report you want to document.
-4. **Copy the Script**: Paste the DAX script into DAX Studio's editor.
+4. **Copy the Script**: Paste the DAX Documenter script into DAX Studio's editor.
 5. **Set Output**: Change the output to 'Static Excel'.
 6. **Run the Script**: Click the Run button (play icon) in DAX Studio.
 7. **Save the File**: Save the generated Excel file.
