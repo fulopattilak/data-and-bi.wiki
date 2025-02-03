@@ -1,6 +1,6 @@
 ### Summary and Usage
 
-You can find my DAX script for report documentation on GitHub: [DAX Documenter](https://github.com/fulopattilak/ms_power_bi/blob/f32054ff8dd96f24306750d4d43f543a3c6feed1/dax/documenter.txt).
+You can find my DAX script for report documentation on GitHub: [DAX Documenter](https://github.com/fulopattilak/ms_power_bi/blob/main/dax/documenter.txt).
 
 The script provides a tabular summary of:
 - Loaded tables (via Power Query or DAX)
