@@ -1,6 +1,6 @@
 ### Intro
 
-Welcome to the Business Intelligence wiki!
+Welcome to the Data and BI wiki!
 
 Explore other pages for Power BI tips, tricks, and insights.
 
