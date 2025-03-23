@@ -1,15 +1,15 @@
 ### Intro
 
-Welcome to the ms_power_bi wiki!
+Welcome to the Business Intelligence wiki!
 
-Check the other pages for Power BI related tips and tricks.
+Explore other pages for Power BI tips, tricks, and insights.
 
-Below is a glossary for abbreviations that I tend to use when I write.
+Below is a glossary of abbreviations commonly used throughout this wiki.
 
 ### Glossary
 
-| Abbreviation | Term |
-|---|---|
-| PBI | Microsoft Power BI|
-| MS | Microsoft |
-| PQ | Power Query |
+| Abbreviation | Term             |
+|--------------|------------------|
+| PBI          | Microsoft Power BI |
+| MS           | Microsoft         |
+| PQ           | Power Query       |
