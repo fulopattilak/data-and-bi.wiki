@@ -35,4 +35,4 @@ After testing various third-party solutions, I found none offered simple, reprod
 
 ### DEV Notes
 
-Updates to DAX information functions from Microsoft may require the script to be adjusted. Future improvements could include additional DAX queries for data model statistics (e.g., record counts, column cardinality).
+Updates to DAX information functions from Microsoft may require the script to be adjusted.
