@@ -10,6 +10,7 @@ The script provides a tabular summary of:
 - Table relationships
 - RLS roles and rules
 - Incremental load rules
+- Calculation groups and items
 
 **How to Use**:
 
