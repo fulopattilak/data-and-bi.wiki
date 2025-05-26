@@ -14,7 +14,7 @@ The script provides a tabular summary of:
 
 **How to Use**:
 
-1. **Install DAX Studio**: I recommend using [MikeCarlo/BusinessOps (GitHub)](https://github.com/MikeCarlo/BusinessOps) to manage Power BI (PBI) extensions.
+1. **Install DAX Studio**: I recommend using [GitHub-DaxStudio/DaxStudio](https://github.com/DaxStudio/DaxStudio)
 2. **Open the report**: Open the report in PBI Desktop.
 3. **Connect to the report**: Open DAX Studio and connect to the report you want to document.
 4. **Copy the script**: Paste the DAX Documenter script into DAX Studio's editor.
