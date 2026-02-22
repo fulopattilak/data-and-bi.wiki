@@ -1,17 +1,15 @@
 ### Summary
 
-You can find my DAX calendar script on my GitHub: [DAX Calendar](https://github.com/fulopattilak/ms_power_bi/blob/main/dax/calendar.txt)
+You can find my DAX calendar script on my GitHub: [DAX Calendar](https://github.com/fulopattilak/ms_power_bi/blob/main/dax/time_calendar.txt)
 
-**Variables**:
-
-- _startDate = Start date of the calendar.
-- _endDate = End date of the calendar.
-- _locale = Locale of the date formats. 
+It is a table that contains a row for every second of a day.
+In Power BI, a consolidated Datetime or separate Date and Time columns for the same event all have their place. A datetime column can be used for a continuous chart axis just as a date can be. However, when it comes to a categorical axis, usually date and time are used separately. Time can be grouped to various categories like time of day: morning and afternoon..., start of hour, 15 minutes bins etc.
 
 ### Justification
 
-A locally created calendar table should be only used if a master calendar is not available from the source.
+In most cases, data warehouses do not have a time calendar available.
 
-Contrary to most cases of table creation, I prefer to create the Calendar table for Power BI in DAX instead of Power Query.
+It is a really small table with a fixed number of rows, so it is a neglegable impact on memory, if implemented in DAX.
+Furthermore, it is faster to change it this way, if additional columns are needed, because the model does not have to be refreshed every time.
 
-The reason for this, is that it is more complex to code a full-featured calendar in Power Query M than in DAX. If additional columns are required, it is much easier to implement them in DAX.
+If Date and Time would be a single calendar table, it would become a considerably big table with no practical benefits. So a separate time calendar is justified.
